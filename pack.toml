@@ -1,0 +1,10 @@
+[custom.all.LensProp]
+type = "local"
+path = "."
+ipkg = "LensProp.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.LensProp-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"
